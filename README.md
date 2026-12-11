@@ -76,13 +76,13 @@ git clone https://github.com/cesarferreira/snap.git
 cd snap
 cargo install --path . --locked
 # or
-make install-release
+make install
 ```
 
 Debug install (faster compile, larger binary):
 
 ```bash
-make install
+CARGO_INCREMENTAL=0 cargo install --path . --locked --bins --debug --force
 ```
 
 Run without installing:
